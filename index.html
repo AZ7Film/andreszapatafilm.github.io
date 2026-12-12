@@ -6,17 +6,22 @@
     <meta name="robots" content="index, follow">
     
     <title>Andrés Zapata | Director, Cinematographer & Photographer — NYC, Long Island & Worldwide</title>
-    <meta name="description" content="Andrés Zapata (AZ7Film) — Independent filmmaker, director, cinematographer, and photographer based in NYC and Glen Cove, Long Island (Nassau County). Available across the United States and worldwide for commercial, narrative, documentary, and fashion film production.">
-    <meta name="keywords" content="Andrés Zapata, AZ7Film, independent filmmaker, cinematographer, director of photography, photographer, Long Island filmmaker, Glen Cove filmmaker, Nassau County DP, NYC director, Brooklyn cinematographer, Queens filmmaker, worldwide film production, cineasta independiente, director de fotografía">
+    <meta name="description" content="Andrés Zapata (AZ7Film): Bilingual director, cinematographer, and photographer in NYC & Long Island with 25+ years of experience in commercial, narrative, and documentary film.">
+    <meta name="keywords" content="Andrés Zapata, AZ7Film, independent filmmaker, cinematographer, director of photography, photographer, Long Island filmmaker, Glen Cove filmmaker, Nassau County DP, NYC director, worldwide film production, cineasta independiente, director de fotografía">
     <link rel="canonical" href="https://andreszapatafilm.com/">
 
     <!-- Open Graph / Social Preview -->
     <meta property="og:title" content="Andrés Zapata | Director, DP & Photographer — NYC, Long Island & Worldwide">
-    <meta property="og:description" content="Interpreting vision and translating it into cinematic presence across NYC, Long Island, the United States, and worldwide.">
+    <meta property="og:description" content="Over 25 years interpreting vision and translating it into cinematic presence across NYC, Long Island, and worldwide.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://andreszapatafilm.com/">
+    <meta property="og:image" content="https://andreszapatafilm.com/og-preview.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Andrés Zapata | Director, DP & Photographer">
+    <meta name="twitter:description" content="Over 25 years interpreting vision and translating it into cinematic presence.">
+    <meta name="twitter:image" content="https://andreszapatafilm.com/og-preview.jpg">
 
-    <!-- Structured Data (Schema.org) for Search Engines & AI Discovery -->
+    <!-- Structured Data (Schema.org) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -26,6 +31,7 @@
           "@id": "https://andreszapatafilm.com/#person",
           "name": "Andrés Zapata",
           "alternateName": ["Andres Zapata", "AZ7Film"],
+          "image": "https://andreszapatafilm.com/og-preview.jpg",
           "jobTitle": [
             "Film Director",
             "Cinematographer",
@@ -35,9 +41,10 @@
             "Video Editor",
             "Colorist"
           ],
-          "description": "Multidisciplinary filmmaker, director, cinematographer, senior editor, and photographer with over 25 years of experience based in New York and Long Island, available for productions across the United States and worldwide.",
+          "description": "Bilingual (EN/ES) multidisciplinary filmmaker, director, cinematographer, senior editor, and photographer with over 25 years of experience based in New York and Long Island, available across the United States and worldwide.",
           "url": "https://andreszapatafilm.com/",
-          "email": "mailto:contact@andreszapatafilm.com",
+          "email": "contact@andreszapatafilm.com",
+          "knowsLanguage": ["English", "Spanish"],
           "homeLocation": {
             "@type": "Place",
             "name": "Glen Cove, Long Island, New York"
@@ -59,6 +66,7 @@
           "@type": "ProfessionalService",
           "@id": "https://andreszapatafilm.com/#business",
           "name": "AZ7Film — Andrés Zapata",
+          "image": "https://andreszapatafilm.com/og-preview.jpg",
           "url": "https://andreszapatafilm.com/",
           "email": "contact@andreszapatafilm.com",
           "founder": {
@@ -102,155 +110,228 @@
 
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { background-color: #000; color: #fff; font-family: 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; scroll-behavior: smooth; }
+        body { background-color: #000; color: #fff; font-family: 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; scroll-behavior: smooth; overflow-x: hidden; }
         
         /* Hero Section */
-        .hero { position: relative; height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; background: #000; }
-        .hero::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.45); z-index: 1; }
+        .hero { position: relative; height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; background: #000; padding: 0 20px; }
+        .hero::before { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,0.48); z-index: 1; }
         #bg-video { position: absolute; top: 50%; left: 50%; min-width: 100%; min-height: 100%; transform: translate(-50%, -50%); z-index: 0; object-fit: cover; }
         
-        .hero-content { position: relative; z-index: 2; }
-        h1 { font-size: clamp(2.2rem, 9vw, 4.2rem); font-weight: 200; letter-spacing: 1.1rem; text-transform: uppercase; }
-        .tagline { font-size: 0.65rem; letter-spacing: 0.5rem; color: #777; text-transform: uppercase; margin-top: 15px; }
+        .hero-content { position: relative; z-index: 2; max-width: 960px; }
+        h1 { font-size: clamp(2rem, 7.5vw, 4.2rem); font-weight: 200; letter-spacing: clamp(0.3rem, 1.8vw, 1.1rem); text-transform: uppercase; }
+        .tagline { font-size: 0.78rem; letter-spacing: 0.35rem; color: #bbb; text-transform: uppercase; margin-top: 16px; }
+        .hero-cta { display: inline-block; margin-top: 36px; padding: 14px 36px; border: 1px solid rgba(255,255,255,0.6); color: #fff; text-decoration: none; font-size: 0.75rem; letter-spacing: 0.25rem; text-transform: uppercase; transition: 0.3s; }
+        .hero-cta:hover { background: #fff; color: #000; border-color: #fff; }
 
-        /* Authority Logos - NIVEL ÉLITE */
-        .authority { padding: 60px 20px; background: #050505; text-align: center; border-top: 1px solid #111; }
-        .logo-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 35px; opacity: 0.3; max-width: 1100px; margin: 0 auto; }
-        .logo-item { font-size: 0.65rem; letter-spacing: 0.2rem; font-weight: bold; text-transform: uppercase; }
+        /* Section Eyebrow */
+        .section-eyebrow { font-size: 0.75rem; letter-spacing: 0.3rem; color: #888; text-transform: uppercase; margin-bottom: 32px; font-weight: 400; text-align: center; }
 
-        /* Bio Estratégica */
-        .bio { padding: 120px 20px; max-width: 900px; margin: 0 auto; text-align: center; }
-        .bio p { color: #888; font-style: italic; font-size: 1.15rem; line-height: 1.9; margin-bottom: 25px; }
-        .location-tag { font-size: 0.55rem; letter-spacing: 0.3rem; color: #888; text-transform: uppercase; display: block; }
+        /* Authority Logos */
+        .authority { padding: 60px 20px; background: #050505; text-align: center; border-top: 1px solid #161616; }
+        .logo-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 42px; max-width: 1100px; margin: 0 auto; }
+        .logo-item { font-size: 0.75rem; letter-spacing: 0.2rem; font-weight: 600; text-transform: uppercase; color: #8f8f8f; }
+
+        /* Bio & Auteur Statement */
+        .bio { padding: 100px 20px; max-width: 900px; margin: 0 auto; text-align: center; }
+        .bio p { color: #b8b8b8; font-style: italic; font-size: 1.15rem; line-height: 1.9; margin-bottom: 24px; }
+        .location-tag { font-size: 0.75rem; letter-spacing: 0.22rem; color: #999; text-transform: uppercase; display: block; margin-bottom: 40px; }
+
+        .tracks-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px; text-align: left; border-top: 1px solid #181818; padding-top: 36px; }
+        .track-card { padding: 20px; border: 1px solid #181818; background: #050505; }
+        .track-title { font-size: 0.75rem; letter-spacing: 0.2rem; color: #fff; text-transform: uppercase; margin-bottom: 8px; }
+        .track-desc { font-size: 0.85rem; color: #999; line-height: 1.6; }
 
         /* Work Grid */
-        .work-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 50px; padding: 60px 40px; max-width: 1300px; margin: 0 auto; }
-        .work-item { display: flex; flex-direction: column; gap: 15px; }
-        .work-label { font-size: 0.55rem; letter-spacing: 0.2rem; color: #555; text-transform: uppercase; border-left: 1px solid #333; padding-left: 10px; }
+        .work-section { max-width: 1300px; margin: 0 auto; padding: 40px 20px 80px; }
+        .work-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 45px; }
+        .work-item { display: flex; flex-direction: column; gap: 12px; }
+        .work-label { font-size: 0.75rem; letter-spacing: 0.16rem; color: #999; text-transform: uppercase; border-left: 2px solid #444; padding-left: 12px; }
         
-        .video-card { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 20px; border: 1px solid #1a1a1a; transition: 0.5s; }
-        .video-card:hover { border-color: #444; transform: translateY(-5px); }
-        .video-card iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; filter: grayscale(1); transition: 0.8s ease; }
-        .video-card:hover iframe { filter: grayscale(0); }
+        .video-card { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; border: 1px solid #222; transition: 0.4s; }
+        .video-card:hover { border-color: #666; transform: translateY(-4px); }
+        .video-card iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
 
-        /* Still Narratives Gallery */
-        .gallery-section { padding: 80px 20px; max-width: 1300px; margin: 0 auto; text-align: center; border-top: 1px solid #111; }
-        .gallery-title { font-size: 0.65rem; letter-spacing: 0.4rem; color: #888; text-transform: uppercase; margin-bottom: 50px; }
-        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
-        .gallery-item { overflow: hidden; position: relative; aspect-ratio: 1/1; border: 1px solid #1a1a1a; }
-        .gallery-item img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); transition: 0.6s ease; }
-        .gallery-item:hover img { filter: grayscale(0); transform: scale(1.05); }
+        /* Still Narratives Gallery (16:9 Cinema Frames + Featured Vertical) */
+        .gallery-section { padding: 80px 20px; max-width: 1300px; margin: 0 auto; text-align: center; border-top: 1px solid #161616; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
+        .gallery-item { overflow: hidden; position: relative; aspect-ratio: 16/9; border: 1px solid #1f1f1f; border-radius: 4px; cursor: pointer; background: #080808; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s ease; display: block; }
 
-        /* Contacto */
-        .contact-section { padding: 120px 20px; text-align: center; }
-        .contact-btn { display: inline-block; padding: 20px 60px; border: 1px solid #fff; color: #fff; text-decoration: none; font-size: 0.8rem; letter-spacing: 0.5rem; text-transform: uppercase; transition: 0.4s; }
+        /* Featured Vertical Frame (IMG_0314) */
+        .featured-vertical { max-width: 440px; margin: 40px auto 0; aspect-ratio: 2/3; border: 1px solid #222; border-radius: 4px; overflow: hidden; cursor: pointer; }
+        .featured-vertical img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s ease; display: block; }
+
+        @media (hover: hover) and (pointer: fine) {
+            .gallery-item img, .featured-vertical img { filter: grayscale(0.8); }
+            .gallery-item:hover img, .featured-vertical:hover img { filter: grayscale(0); transform: scale(1.04); }
+        }
+
+        /* Lightbox Modal */
+        .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.94); z-index: 9999; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out; }
+        .lightbox.open { display: flex; }
+        .lightbox img { max-width: 95vw; max-height: 90vh; object-fit: contain; border: 1px solid #222; }
+        .lightbox-close { position: absolute; top: 20px; right: 28px; color: #fff; font-size: 2rem; font-weight: 200; cursor: pointer; background: none; border: none; }
+
+        /* Contact */
+        .contact-section { padding: 100px 20px; text-align: center; border-top: 1px solid #161616; }
+        .contact-btn { display: inline-block; padding: 18px 48px; border: 1px solid #fff; color: #fff; text-decoration: none; font-size: 0.8rem; letter-spacing: 0.35rem; text-transform: uppercase; transition: 0.3s; }
         .contact-btn:hover { background: #fff; color: #000; }
+
+        .email-copy-wrap { margin-top: 22px; font-size: 0.85rem; color: #aaa; }
+        .copy-btn { background: none; border: 1px solid #444; color: #ccc; padding: 4px 10px; margin-left: 8px; font-size: 0.7rem; letter-spacing: 0.1rem; text-transform: uppercase; cursor: pointer; border-radius: 3px; transition: 0.2s; }
+        .copy-btn:hover { border-color: #fff; color: #fff; }
         
-        .availability { font-size: 0.6rem; letter-spacing: 0.2rem; color: #888; text-transform: uppercase; margin-top: 30px; }
-        .scale-note { font-size: 0.5rem; letter-spacing: 0.15rem; color: #888; text-transform: uppercase; margin-top: 10px; }
+        .availability { font-size: 0.78rem; letter-spacing: 0.18rem; color: #999; text-transform: uppercase; margin-top: 28px; }
+        .scale-note { font-size: 0.75rem; letter-spacing: 0.15rem; color: #888; text-transform: uppercase; margin-top: 10px; }
 
-        .social-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 50px; opacity: 0.45; transition: 0.3s; }
-        .social-links:hover { opacity: 0.85; }
-        .social-links a { color: #fff; text-decoration: none; font-size: 0.6rem; letter-spacing: 0.2rem; text-transform: uppercase; }
+        .social-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 45px; }
+        .social-links a { color: #999; text-decoration: none; font-size: 0.75rem; letter-spacing: 0.2rem; text-transform: uppercase; transition: 0.2s; }
+        .social-links a:hover { color: #fff; }
 
-        footer { text-align: center; padding: 80px 20px; color: #444; font-size: 0.5rem; letter-spacing: 0.3rem; border-top: 1px solid #0a0a0a; text-transform: uppercase; }
+        footer { text-align: center; padding: 60px 20px; color: #777; font-size: 0.75rem; letter-spacing: 0.2rem; border-top: 1px solid #111; text-transform: uppercase; }
+
+        @media (prefers-reduced-motion: reduce) {
+            * { transition: none !important; scroll-behavior: auto !important; }
+        }
     </style>
 </head>
 <body>
 
-    <section class="hero">
-        <video autoplay muted loop playsinline id="bg-video" poster="https://images.unsplash.com/photo-1492691523569-de8128ee7303?q=80&w=2070">
-            <source src="HeroBG4.mov" type="video/mp4">
+    <header class="hero">
+        <video autoplay muted loop playsinline aria-hidden="true" id="bg-video" poster="hero-poster.jpg">
+            <source src="hero-bg.mp4" type="video/mp4">
         </video>
         <div class="hero-content">
             <h1>Andrés Zapata</h1>
             <p class="tagline">Director &bull; Cinematographer &bull; Photographer &bull; Editor</p>
+            <a href="#selected-work" class="hero-cta">View Selected Work</a>
         </div>
-    </section>
+    </header>
 
-    <section class="authority">
-        <div class="logo-grid">
-            <span class="logo-item">JACK DANIEL'S</span>
-            <span class="logo-item">COLUMBIA UNIVERSITY</span>
-            <span class="logo-item">CONCHA Y TORO</span>
-            <span class="logo-item">NYC GOVERNMENT (BPCA)</span>
-            <span class="logo-item">U.S. ARMY</span>
-            <span class="logo-item">KORBEL</span>
-            <span class="logo-item">THE WINGS CLUB</span>
-            <span class="logo-item">TELEMUNDO</span>
-        </div>
-    </section>
+    <main>
+        <section class="authority" aria-labelledby="clients-heading">
+            <h2 id="clients-heading" class="section-eyebrow">Selected Clients &amp; Collaborations</h2>
+            <div class="logo-grid">
+                <span class="logo-item">JACK DANIEL'S</span>
+                <span class="logo-item">COLUMBIA UNIVERSITY</span>
+                <span class="logo-item">CONCHA Y TORO</span>
+                <span class="logo-item">NYC GOVERNMENT (BPCA)</span>
+                <span class="logo-item">U.S. ARMY</span>
+                <span class="logo-item">KORBEL</span>
+                <span class="logo-item">THE WINGS CLUB</span>
+                <span class="logo-item">TELEMUNDO</span>
+            </div>
+        </section>
 
-    <section class="bio">
-        <p>"With over 25 years in the industry, Andrés Zapata interprets vision and translates it into cinematic presence — delivering visual excellence in filmmaking, cinematography, and photography for brands, institutions, and independent stories at every scale."</p>
-        <span class="location-tag">Based in New York (NYC &amp; Long Island) &bull; Available Nationwide &amp; Worldwide</span>
-    </section>
+        <section class="bio" aria-label="Biography and Capabilities">
+            <p>"With over 25 years in the industry, Andrés Zapata interprets vision and translates it into cinematic presence — applying the same visual discipline, emotional tension, and narrative control across commercial, narrative, documentary, and fashion production."</p>
+            <span class="location-tag">NYC &amp; Long Island Gold Coast (Glen Cove) &bull; Bilingual (EN / ES) &bull; Available Worldwide</span>
 
-    <section class="work-grid">
-        <div class="work-item">
-            <span class="work-label">Commissioned Narrative &bull; Brand Story</span>
-            <div class="video-card"><iframe src="https://www.youtube.com/embed/_ZAWoywhCXI?modestbranding=1&rel=0" title="Commissioned Narrative - Andrés Zapata" frameborder="0" allowfullscreen></iframe></div>
-        </div>
-        <div class="work-item">
-            <span class="work-label">Institutional Film &bull; Urban Narrative</span>
-            <div class="video-card"><iframe src="https://www.youtube.com/embed/a60BLOOSero?modestbranding=1&rel=0" title="Institutional Film - Andrés Zapata" frameborder="0" allowfullscreen></iframe></div>
-        </div>
-        <div class="work-item">
-            <span class="work-label">Cinematic Study &bull; The Blue Hour, NYC</span>
-            <div class="video-card"><iframe src="https://www.youtube.com/embed/DdCyRJfabzo?modestbranding=1&rel=0" title="The Blue Hour NYC - Andrés Zapata" frameborder="0" allowfullscreen></iframe></div>
-        </div>
-    </section>
+            <div class="tracks-grid">
+                <div class="track-card">
+                    <h3 class="track-title">For Brands &amp; Institutions</h3>
+                    <p class="track-desc">End-to-end production via AZ7Film — from creative direction and cinematography to editing and color grading.</p>
+                </div>
+                <div class="track-card">
+                    <h3 class="track-title">For Agencies &amp; Productions</h3>
+                    <p class="track-desc">Senior Director or Director of Photography bookings for narrative, commercial, and international crews.</p>
+                </div>
+            </div>
+        </section>
 
-    <section class="gallery-section">
-        <h2 class="gallery-title">Still Narratives &amp; Behind The Scenes</h2>
-        <div class="gallery-grid">
-            <div class="gallery-item"><img src="Foto_del_Episodio_Sera.jpg" alt="Andrés Zapata Cinematography & Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_0092.JPG" alt="Andrés Zapata Photography & Film Frame" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_0143.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_0293.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_0314.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_0331.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_0496.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_0709.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_1140.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_1335.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_2670.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_4333.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_6872.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_7039.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_7120.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_7619.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_7720.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_7745.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_7945.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_9786.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_9856.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_9858.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-            <div class="gallery-item"><img src="IMG_9972.JPG" alt="Andrés Zapata Still Narrative" loading="lazy"></div>
-        </div>
-    </section>
+        <section id="selected-work" class="work-section" aria-labelledby="work-heading">
+            <h2 id="work-heading" class="section-eyebrow">Selected Film &amp; Commercial Work</h2>
+            <div class="work-grid">
+                <article class="work-item">
+                    <span class="work-label">Commissioned Narrative &bull; Brand Story</span>
+                    <div class="video-card">
+                        <iframe loading="lazy" src="https://www.youtube.com/embed/_ZAWoywhCXI?modestbranding=1&rel=0" title="Commissioned Narrative - Andrés Zapata" allowfullscreen></iframe>
+                    </div>
+                </article>
+                <article class="work-item">
+                    <span class="work-label">Institutional Film &bull; Urban Narrative</span>
+                    <div class="video-card">
+                        <iframe loading="lazy" src="https://www.youtube.com/embed/a60BLOOSero?modestbranding=1&rel=0" title="Institutional Film - Andrés Zapata" allowfullscreen></iframe>
+                    </div>
+                </article>
+                <article class="work-item">
+                    <span class="work-label">Cinematic Study &bull; The Blue Hour, NYC</span>
+                    <div class="video-card">
+                        <iframe loading="lazy" src="https://www.youtube.com/embed/DdCyRJfabzo?modestbranding=1&rel=0" title="The Blue Hour NYC - Andrés Zapata" allowfullscreen></iframe>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-    <section class="contact-section">
-        <a href="mailto:contact@andreszapatafilm.com" class="contact-btn">Start a Collaboration</a>
-        <p class="availability">Available for commercial, narrative, documentary &amp; photography work</p>
-        <p class="scale-note">Projects of all scales welcome &bull; NYC, Long Island &amp; Worldwide</p>
-        
-        <div class="social-links">
-            <a href="https://www.youtube.com/@az7film" target="_blank" rel="noopener noreferrer">YouTube</a>
-            <span>&bull;</span>
-            <a href="https://www.instagram.com/andreszapatafilm/" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <span>&bull;</span>
-            <a href="https://filmfreeway.com/AndresZapata" target="_blank" rel="noopener noreferrer">FilmFreeway</a>
-            <span>&bull;</span>
-            <a href="https://www.pond5.com/artist/andreszapata007" target="_blank" rel="noopener noreferrer">Pond5</a>
-            <span>&bull;</span>
-            <a href="https://www.shutterstock.com/g/Andres_Z" target="_blank" rel="noopener noreferrer">Shutterstock</a>
-        </div>
-    </section>
+        <section class="gallery-section" aria-labelledby="stills-heading">
+            <h2 id="stills-heading" class="section-eyebrow">Still Narratives &amp; Cinematography Frames</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox(this)"><img src="still-01-night-interior-tension.jpg" alt="Night interior cinematography with cool window light and warm tungsten contrast by Andrés Zapata" loading="lazy"></div>
+                <div class="gallery-item" onclick="openLightbox(this)"><img src="still-02-dramatic-closeup-portrait.jpg" alt="Dramatic cool-toned close-up narrative frame by Andrés Zapata" loading="lazy"></div>
+                <div class="gallery-item" onclick="openLightbox(this)"><img src="still-03-window-silhouette-nyc.jpg" alt="Backlit window silhouette portrait in New York by Andrés Zapata" loading="lazy"></div>
+                <div class="gallery-item" onclick="openLightbox(this)"><img src="still-04-nyc-night-street-scene.jpg" alt="Night exterior urban street scene cinematography in NYC by Andrés Zapata" loading="lazy"></div>
+                <div class="gallery-item" onclick="openLightbox(this)"><img src="still-05-alleyway-chiaroscuro.jpg" alt="Overhead natural chiaroscuro lighting in urban alleyway by Andrés Zapata" loading="lazy"></div>
+                <div class="gallery-item" onclick="openLightbox(this)"><img src="still-06-bedroom-depth-framing.jpg" alt="Two-plane narrative depth composition in interior scene by Andrés Zapata" loading="lazy"></div>
+                <div class="gallery-item" onclick="openLightbox(this)"><img src="still-07-framed-bars-portrait.jpg" alt="Symmetrical psychological framing through bars by Andrés Zapata" loading="lazy"></div>
+                <div class="gallery-item" onclick="openLightbox(this)"><img src="still-08-over-shoulder-dialogue.jpg" alt="Over-the-shoulder interior dialogue frame with glass reflection by Andrés Zapata" loading="lazy"></div>
+                <div class="gallery-item" onclick="openLightbox(this)"><img src="still-09-shadow-play-closeup.jpg" alt="Noir shadow play across close-up portrait by Andrés Zapata" loading="lazy"></div>
+                <div class="gallery-item" onclick="openLightbox(this)"><img src="still-10-low-key-two-shot.jpg" alt="Low-key moody interior lighting with practical lamp by Andrés Zapata" loading="lazy"></div>
+                <div class="gallery-item" onclick="openLightbox(this)"><img src="still-11-japanese-screen-portrait.jpg" alt="Warm side-lit portrait framed against traditional Japanese screen by Andrés Zapata" loading="lazy"></div>
+                <div class="gallery-item" onclick="openLightbox(this)"><img src="still-12-warm-key-character.jpg" alt="Warm key-lit character study with shallow depth of field by Andrés Zapata" loading="lazy"></div>
+            </div>
+
+            <!-- Featured Golden Hour Vertical Frame -->
+            <div class="featured-vertical" onclick="openLightbox(this)">
+                <img src="still-13-manhattan-golden-hour.jpg" alt="Golden hour sunset silhouette overlooking Manhattan skyline by Andrés Zapata" loading="lazy">
+            </div>
+        </section>
+
+        <section class="contact-section" aria-labelledby="contact-heading">
+            <h2 id="contact-heading" class="section-eyebrow">Inquiries &amp; Production Booking</h2>
+            <a href="mailto:contact@andreszapatafilm.com" class="contact-btn">Start a Collaboration</a>
+            <div class="email-copy-wrap">
+                <span>contact@andreszapatafilm.com</span>
+                <button type="button" class="copy-btn" onclick="navigator.clipboard.writeText('contact@andreszapatafilm.com'); this.textContent='Copied!';">Copy</button>
+            </div>
+            <p class="availability">Available for commercial, narrative, documentary &amp; photography work</p>
+            <p class="scale-note">Projects of all scales welcome &bull; NYC, Long Island &amp; Worldwide</p>
+            
+            <div class="social-links">
+                <a href="https://www.youtube.com/@az7film" target="_blank" rel="noopener noreferrer">YouTube</a>
+                <a href="https://www.instagram.com/andreszapatafilm/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://filmfreeway.com/AndresZapata" target="_blank" rel="noopener noreferrer">FilmFreeway</a>
+                <a href="https://www.pond5.com/artist/andreszapata007" target="_blank" rel="noopener noreferrer">Pond5</a>
+                <a href="https://www.shutterstock.com/g/Andres_Z" target="_blank" rel="noopener noreferrer">Shutterstock</a>
+            </div>
+        </section>
+    </main>
 
     <footer>
         &copy; 2026 ANDRÉS ZAPATA FILM &bull; AZ7FILM &bull; NEW YORK &bull; ALL RIGHTS RESERVED
     </footer>
+
+    <!-- Lightbox Overlay -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+        <img id="lightbox-img" src="" alt="Expanded frame">
+    </div>
+
+    <script>
+        function openLightbox(el) {
+            const img = el.querySelector('img');
+            const lb = document.getElementById('lightbox');
+            const lbImg = document.getElementById('lightbox-img');
+            lbImg.src = img.src;
+            lbImg.alt = img.alt;
+            lb.classList.add('open');
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('open');
+        }
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeLightbox();
+        });
+    </script>
 
 </body>
 </html>
