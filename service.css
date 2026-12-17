@@ -180,6 +180,15 @@ footer { padding: 27px 20px; text-align: center; background: #0b0b09; color: #81
   .client-list { gap: 15px 22px; }
   .client-list span { font-size: .58rem; }
 }
+.about-portrait {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 20%;
+  border: 1px solid rgba(37,35,31,.16);
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
